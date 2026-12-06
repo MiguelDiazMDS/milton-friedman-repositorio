@@ -1,0 +1,1759 @@
+/* ==========================================================================
+   components.css — Hero, Dialéctica, 5 Pilares, Simuladores, Debates y Mapa
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   0. Portada (Hero) y Mapa Visual Inicial
+   -------------------------------------------------------------------------- */
+.hero {
+  padding-top: calc(var(--nav-h) + clamp(28px, 4vw, 52px));
+  padding-bottom: clamp(40px, 5vw, 60px);
+  background-color: var(--bg-paper);
+  border-bottom: 1px solid var(--border);
+}
+
+.hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: clamp(32px, 5vw, 64px);
+  align-items: center;
+}
+
+.hero__content {
+  display: grid;
+  gap: var(--s-5);
+  align-content: start;
+}
+
+.hero__facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-4);
+  font-size: var(--t-small);
+  font-weight: 500;
+  color: var(--ink-muted);
+}
+
+.hero__fact {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+}
+
+.hero__fact + .hero__fact::before {
+  content: "·";
+  color: var(--border-strong);
+  margin-right: var(--s-2);
+}
+
+.hero__lead {
+  font-size: var(--t-lead);
+  line-height: 1.56;
+  color: var(--ink-secondary);
+  max-width: 54ch;
+}
+
+.hero-portrait {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--r-md);
+  background-color: var(--bg-ink);
+  aspect-ratio: 4 / 5;
+  max-height: 520px;
+  width: 100%;
+  border: 1px solid var(--border);
+}
+
+.hero-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+/* Mapa visual inicial de salto rápido a los 5 pilares */
+.pillar-map {
+  margin-top: clamp(36px, 4.5vw, 56px);
+  padding-top: var(--s-5);
+  border-top: 1px solid var(--border);
+}
+
+.pillar-map__label {
+  font-size: var(--t-label);
+  font-weight: 500;
+  color: var(--ink-muted);
+  margin-bottom: var(--s-3);
+}
+
+.pillar-map__grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--s-3);
+}
+
+.pillar-jump {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  padding: var(--s-4);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  text-decoration: none;
+  color: var(--ink);
+  transition:
+    transform var(--m-in) var(--m-ease),
+    border-color var(--m-in) var(--m-ease),
+    box-shadow var(--m-in) var(--m-ease);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .pillar-jump:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent-navy);
+    box-shadow: var(--shadow-hover);
+  }
+}
+
+.pillar-jump__num {
+  font-family: var(--font-serif);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--accent-navy);
+}
+
+.pillar-jump__title {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--ink);
+}
+
+.pillar-jump__hint {
+  font-size: var(--t-label);
+  color: var(--ink-muted);
+  line-height: 1.4;
+}
+
+@media (max-width: 1024px) {
+  .hero__grid {
+    grid-template-columns: 1fr;
+  }
+  .hero-portrait {
+    max-width: 440px;
+    max-height: 440px;
+  }
+  .pillar-map__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .pillar-jump:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .pillar-map__grid {
+    grid-template-columns: 1fr;
+  }
+  .btn-row .btn {
+    width: 100%;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   0B. El maestro de la comunicación y la dialéctica
+   -------------------------------------------------------------------------- */
+.rhetoric__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: clamp(32px, 5vw, 64px);
+  align-items: start;
+}
+
+.rhetoric__copy {
+  display: grid;
+  gap: var(--s-4);
+}
+
+.rhetoric__copy p {
+  color: var(--ink-secondary);
+  max-width: var(--measure);
+}
+
+.rhetoric__portrait {
+  overflow: hidden;
+  border-radius: var(--r-md);
+  background-color: var(--bg-ink);
+  border: 1px solid var(--border);
+  aspect-ratio: 4 / 5;
+  max-height: 430px;
+}
+
+.rhetoric__portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
+  filter: contrast(1.04);
+}
+
+/* 3 claves de su estilo argumentativo */
+.rhetoric-keys {
+  margin-top: var(--s-7);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s-5);
+}
+
+.rhetoric-key {
+  padding: var(--s-5);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent-navy);
+  border-radius: var(--r-md);
+  display: grid;
+  gap: var(--s-2);
+  align-content: start;
+}
+
+.rhetoric-key__index {
+  font-family: var(--font-serif);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--accent-navy);
+}
+
+.rhetoric-key__title {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+.rhetoric-key__body {
+  font-size: 0.95rem;
+  color: var(--ink-secondary);
+  line-height: 1.55;
+}
+
+/* Citas célebres con contexto */
+.quotes-block {
+  margin-top: var(--s-7);
+  padding-top: var(--s-6);
+  border-top: 1px solid var(--border);
+}
+
+.quotes-block__title {
+  font-size: var(--t-label);
+  font-weight: 600;
+  color: var(--ink-muted);
+  margin-bottom: var(--s-5);
+}
+
+.quotes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-5);
+}
+
+.quote-card {
+  padding: var(--s-5);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--s-4);
+}
+
+.quote-card__text {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.1875rem;
+  line-height: 1.48;
+  color: var(--ink);
+}
+
+.quote-card__meta {
+  padding-top: var(--s-3);
+  border-top: 1px solid var(--border);
+  display: grid;
+  gap: 2px;
+}
+
+.quote-card__source {
+  font-size: var(--t-small);
+  font-weight: 600;
+  color: var(--accent-navy);
+}
+
+.quote-card__context {
+  font-size: var(--t-label);
+  color: var(--ink-muted);
+  line-height: 1.45;
+}
+
+@media (max-width: 960px) {
+  .rhetoric__grid,
+  .rhetoric-keys,
+  .quotes-grid {
+    grid-template-columns: 1fr;
+  }
+  .rhetoric__portrait {
+    max-width: 360px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   1. Anatomía uniforme de los 5 pilares fundamentales
+   -------------------------------------------------------------------------- */
+.pillars-intro {
+  padding-block: clamp(44px, 5vw, 64px);
+  background-color: var(--bg-ink);
+  color: var(--ink-on-dark);
+}
+
+.pillars-intro__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--s-5);
+}
+
+.pillars-intro h2 {
+  color: var(--ink-on-dark);
+}
+
+.pillars-intro__sub {
+  max-width: 52ch;
+  color: var(--ink-on-dark-muted);
+  font-size: var(--t-body);
+}
+
+.pillar {
+  padding-top: clamp(76px, 7.5vw, 100px);
+  padding-bottom: clamp(56px, 6.5vw, 88px);
+  border-bottom: 1px solid var(--border);
+}
+
+.pillar--paper {
+  background-color: var(--bg-paper);
+}
+
+.pillar--surface {
+  background-color: var(--bg-surface);
+}
+
+.pillar__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s-2) var(--s-5);
+  padding-bottom: var(--s-4);
+  border-bottom: 1px solid var(--border-strong);
+  margin-bottom: var(--s-6);
+}
+
+.pillar__meta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-3);
+  font-size: var(--t-label);
+  font-weight: 600;
+  color: var(--accent-navy);
+}
+
+.pillar__source {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--t-small);
+  color: var(--ink-muted);
+}
+
+/* 1. La idea en una frase */
+.pillar__thesis-block {
+  display: grid;
+  gap: var(--s-2);
+  margin-bottom: var(--s-5);
+  padding-left: var(--s-5);
+  border-left: 3px solid var(--accent-navy);
+}
+
+.pillar__step-label {
+  font-size: var(--t-label);
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.pillar__thesis {
+  font-family: var(--font-serif);
+  font-size: var(--t-thesis);
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  max-width: 44ch;
+}
+
+/* 2. Explicación directa */
+.pillar__explanation {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-5);
+  margin-bottom: var(--s-6);
+}
+
+.pillar__explanation p {
+  color: var(--ink-secondary);
+  max-width: 54ch;
+}
+
+/* 3. Módulo visual / interactivo (lámina editorial) */
+.plate {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-md);
+  padding: clamp(20px, 3vw, 36px);
+  margin-bottom: var(--s-6);
+}
+
+.plate__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s-2) var(--s-4);
+  margin-bottom: var(--s-5);
+  padding-bottom: var(--s-3);
+  border-bottom: 1px solid var(--border);
+}
+
+.plate__title {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.plate__instruction {
+  font-size: var(--t-label);
+  color: var(--ink-muted);
+}
+
+/* 4 & 5. Ejemplo cotidiano + El matiz que suele omitirse */
+.pillar__footnotes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-5);
+}
+
+.callout {
+  padding: var(--s-5);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent-navy);
+  border-radius: var(--r-md);
+  display: grid;
+  gap: var(--s-2);
+  align-content: start;
+}
+
+.callout--nuance {
+  border-left-color: var(--accent-burgundy);
+  background-color: #FAF6F3;
+}
+
+.callout__label {
+  font-size: var(--t-label);
+  font-weight: 600;
+  color: var(--accent-navy);
+}
+
+.callout--nuance .callout__label {
+  color: var(--accent-burgundy);
+}
+
+.callout__text {
+  font-size: 0.96875rem;
+  color: var(--ink-secondary);
+  line-height: 1.58;
+}
+
+@media (max-width: 820px) {
+  .pillar__explanation,
+  .pillar__footnotes {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Módulo Interactivo Pilar I: Matriz 2×2 de gasto del dinero
+   -------------------------------------------------------------------------- */
+.matrix-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: var(--s-6);
+  align-items: stretch;
+}
+
+.matrix-grid {
+  display: grid;
+  grid-template-columns: 108px repeat(2, minmax(0, 1fr));
+  grid-template-rows: auto repeat(2, 1fr);
+  gap: var(--s-3);
+  align-items: stretch;
+}
+
+.matrix-axis {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: var(--t-label);
+  font-weight: 600;
+  color: var(--ink-muted);
+  padding: var(--s-2);
+}
+
+.matrix-axis--col {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: var(--s-3);
+}
+
+.matrix-axis--row {
+  border-right: 1px solid var(--border);
+  padding-right: var(--s-3);
+  text-align: right;
+  justify-content: flex-end;
+}
+
+.matrix-cell {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--s-3);
+  text-align: left;
+  padding: var(--s-4);
+  min-height: 146px;
+  background-color: var(--bg-paper);
+  border: 1.5px solid var(--border);
+  border-radius: var(--r-md);
+  cursor: pointer;
+  transition:
+    transform var(--m-in) var(--m-ease),
+    border-color var(--m-in) var(--m-ease),
+    background-color var(--m-in) var(--m-ease),
+    box-shadow var(--m-in) var(--m-ease);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .matrix-cell:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent-navy);
+    box-shadow: var(--shadow-hover);
+  }
+}
+
+.matrix-cell.is-active {
+  background-color: var(--bg-card);
+  border-color: var(--accent-navy);
+  box-shadow: inset 0 0 0 1px var(--accent-navy), var(--shadow-hover);
+}
+
+.matrix-cell[data-quadrant="q4"].is-active {
+  border-color: var(--accent-burgundy);
+  box-shadow: inset 0 0 0 1px var(--accent-burgundy), var(--shadow-hover);
+}
+
+.matrix-cell__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-2);
+}
+
+.matrix-cell__id {
+  font-family: var(--font-serif);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--accent-navy);
+}
+
+.matrix-cell[data-quadrant="q4"] .matrix-cell__id {
+  color: var(--accent-burgundy);
+}
+
+.matrix-cell__tag {
+  font-size: var(--t-label);
+  font-weight: 500;
+  color: var(--ink-muted);
+}
+
+.matrix-cell__title {
+  font-family: var(--font-serif);
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+.matrix-cell__mini {
+  display: flex;
+  gap: var(--s-3);
+  font-size: var(--t-label);
+  color: var(--ink-secondary);
+}
+
+.matrix-cell__mini span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.dot-level {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dot-level--high { background-color: var(--accent-forest); }
+.dot-level--mid { background-color: var(--accent-ochre); }
+.dot-level--low { background-color: var(--accent-burgundy); }
+
+/* Panel inspector de cuadrante */
+.matrix-detail {
+  padding: var(--s-5);
+  background-color: var(--bg-paper);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--s-5);
+}
+
+.matrix-detail__head {
+  display: grid;
+  gap: var(--s-1);
+}
+
+.matrix-detail__kicker {
+  font-size: var(--t-label);
+  font-weight: 600;
+  color: var(--accent-navy);
+}
+
+.matrix-detail__title {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: var(--ink);
+  line-height: 1.2;
+}
+
+.matrix-detail__subtitle {
+  font-size: var(--t-small);
+  color: var(--ink-muted);
+}
+
+.meters {
+  display: grid;
+  gap: var(--s-4);
+}
+
+.meter {
+  display: grid;
+  gap: var(--s-2);
+}
+
+.meter__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--s-2);
+  font-size: var(--t-small);
+}
+
+.meter__label {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.meter__value {
+  font-weight: 600;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.meter__track {
+  height: 10px;
+  background-color: rgba(26, 25, 23, 0.1);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.meter__fill {
+  height: 100%;
+  border-radius: 999px;
+  background-color: var(--accent-forest);
+  transform-origin: left;
+  transition: width 280ms var(--m-ease), background-color 220ms var(--m-ease);
+}
+
+.meter__fill--high { background-color: var(--accent-forest); }
+.meter__fill--mid { background-color: var(--accent-ochre); }
+.meter__fill--low { background-color: var(--accent-burgundy); }
+
+.matrix-detail__example {
+  padding-top: var(--s-4);
+  border-top: 1px solid var(--border);
+  display: grid;
+  gap: var(--s-2);
+}
+
+.matrix-detail__example strong {
+  font-size: var(--t-label);
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.matrix-detail__example p {
+  font-size: 0.95rem;
+  color: var(--ink-secondary);
+  line-height: 1.5;
+}
+
+@media (max-width: 960px) {
+  .matrix-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .matrix-grid {
+    grid-template-columns: 1fr;
+  }
+  .matrix-axis {
+    display: none;
+  }
+  .matrix-cell {
+    min-height: auto;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Módulo Visual Pilar II: Relación Principal -> Agente (Doctrina Friedman)
+   -------------------------------------------------------------------------- */
+.pa-diagram {
+  display: grid;
+  gap: var(--s-5);
+}
+
+.pa-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 48px minmax(0, 1fr) 48px minmax(0, 1.15fr);
+  align-items: stretch;
+  gap: var(--s-2);
+}
+
+.pa-node {
+  padding: var(--s-4);
+  border-radius: var(--r-md);
+  border: 1px solid var(--border);
+  background-color: var(--bg-paper);
+  display: grid;
+  gap: var(--s-1);
+  align-content: start;
+}
+
+.pa-node--principal {
+  border-top: 3px solid var(--accent-navy);
+}
+
+.pa-node--agent {
+  border-top: 3px solid var(--accent-ochre);
+}
+
+.pa-node--outcome-good {
+  border-top: 3px solid var(--accent-forest);
+  background-color: var(--accent-forest-soft);
+}
+
+.pa-node--outcome-bad {
+  border-top: 3px solid var(--accent-burgundy);
+  background-color: var(--accent-burgundy-soft);
+}
+
+.pa-node__role {
+  font-size: var(--t-label);
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.pa-node--outcome-good .pa-node__role {
+  color: var(--accent-forest);
+}
+
+.pa-node--outcome-bad .pa-node__role {
+  color: var(--accent-burgundy);
+}
+
+.pa-node__title {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.pa-node__desc {
+  font-size: var(--t-small);
+  color: var(--ink-secondary);
+  line-height: 1.48;
+}
+
+.pa-arrow {
+  display: grid;
+  place-items: center;
+  color: var(--ink-muted);
+}
+
+.pa-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-4);
+}
+
+@media (max-width: 900px) {
+  .pa-row {
+    grid-template-columns: 1fr;
+  }
+  .pa-arrow {
+    transform: rotate(90deg);
+    height: 28px;
+  }
+  .pa-split {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Módulo Interactivo Pilar III: Simulador M · V = P · Q
+   -------------------------------------------------------------------------- */
+.monetary-sim {
+  display: grid;
+  gap: var(--s-6);
+}
+
+.equation-board {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr;
+  align-items: center;
+  gap: var(--s-3);
+  padding: var(--s-5);
+  background-color: var(--bg-paper);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+}
+
+.eq-var {
+  padding: var(--s-4);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  text-align: center;
+  display: grid;
+  gap: 4px;
+}
+
+.eq-var--m {
+  border-top: 3px solid var(--accent-navy);
+}
+
+.eq-var--p {
+  border-top: 3px solid var(--accent-burgundy);
+}
+
+.eq-var--const {
+  border-top: 3px solid var(--border-strong);
+}
+
+.eq-var__symbol {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.1;
+}
+
+.eq-var__val {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--accent-navy);
+  line-height: 1.15;
+}
+
+.eq-var--p .eq-var__val {
+  color: var(--accent-burgundy);
+}
+
+.eq-var--const .eq-var__val {
+  color: var(--ink-secondary);
+}
+
+.eq-var__name {
+  font-size: var(--t-label);
+  color: var(--ink-muted);
+  line-height: 1.3;
+}
+
+.eq-op {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  color: var(--ink-muted);
+  text-align: center;
+}
+
+.sim-controls-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: var(--s-6);
+  align-items: start;
+}
+
+.sim-control-box {
+  display: grid;
+  gap: var(--s-4);
+}
+
+.slider-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--s-3);
+}
+
+.slider-label {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.slider-readout {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--accent-navy);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.sim-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(26, 25, 23, 0.14);
+  cursor: pointer;
+}
+
+.sim-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--accent-navy);
+  border: 3px solid var(--bg-card);
+  box-shadow: 0 1px 4px rgba(26, 25, 23, 0.35);
+  cursor: pointer;
+}
+
+.sim-range::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--accent-navy);
+  border: 3px solid var(--bg-card);
+  box-shadow: 0 1px 4px rgba(26, 25, 23, 0.35);
+  cursor: pointer;
+}
+
+.sim-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+}
+
+.chip-btn {
+  min-height: 36px;
+  padding: 0 var(--s-3);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-sm);
+  background: var(--bg-paper);
+  font-size: var(--t-label);
+  font-weight: 500;
+  color: var(--ink-secondary);
+  cursor: pointer;
+  transition: background-color var(--m-in) var(--m-ease), border-color var(--m-in) var(--m-ease), color var(--m-in) var(--m-ease);
+}
+
+.chip-btn:hover {
+  border-color: var(--accent-navy);
+  color: var(--ink);
+}
+
+.chip-btn.is-active {
+  background-color: var(--accent-navy);
+  border-color: var(--accent-navy);
+  color: var(--ink-on-dark);
+}
+
+.sim-toggle {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  padding: var(--s-3) var(--s-4);
+  background-color: var(--bg-paper);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  font-size: var(--t-small);
+  color: var(--ink-secondary);
+  cursor: pointer;
+}
+
+.sim-toggle input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--accent-navy);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* Resultado visual: precios y poder adquisitivo */
+.sim-impact {
+  padding: var(--s-5);
+  background-color: var(--bg-paper);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  display: grid;
+  gap: var(--s-4);
+}
+
+.impact-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-4);
+}
+
+.impact-stat {
+  display: grid;
+  gap: 4px;
+}
+
+.impact-stat__label {
+  font-size: var(--t-label);
+  color: var(--ink-muted);
+  font-weight: 500;
+}
+
+.impact-stat__num {
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  font-weight: 500;
+  line-height: 1.1;
+  color: var(--ink);
+}
+
+.impact-stat__num--alert {
+  color: var(--accent-burgundy);
+}
+
+.basket-visual {
+  display: grid;
+  gap: var(--s-2);
+  padding-top: var(--s-3);
+  border-top: 1px solid var(--border);
+}
+
+.basket-visual__label {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--t-label);
+  color: var(--ink-secondary);
+  font-weight: 500;
+}
+
+.basket-units {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 6px;
+}
+
+.basket-unit {
+  height: 22px;
+  border-radius: 3px;
+  background-color: var(--accent-forest);
+  transition: background-color 200ms var(--m-ease), opacity 200ms var(--m-ease);
+}
+
+.basket-unit.is-lost {
+  background-color: rgba(123, 34, 46, 0.16);
+  border: 1px dashed rgba(123, 34, 46, 0.45);
+}
+
+.sim-summary {
+  font-size: var(--t-small);
+  color: var(--ink-secondary);
+  line-height: 1.5;
+}
+
+@media (max-width: 860px) {
+  .equation-board {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .eq-op {
+    display: none;
+  }
+  .sim-controls-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Módulo Visual Pilar IV: Poder concentrado vs Poder separado
+   -------------------------------------------------------------------------- */
+.power-compare {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-5);
+}
+
+.power-col {
+  padding: var(--s-5);
+  border-radius: var(--r-md);
+  border: 1px solid var(--border);
+  background-color: var(--bg-paper);
+  display: grid;
+  gap: var(--s-4);
+  align-content: start;
+}
+
+.power-col--concentrated {
+  border-top: 3px solid var(--accent-burgundy);
+}
+
+.power-col--separated {
+  border-top: 3px solid var(--accent-forest);
+}
+
+.power-col__head {
+  display: grid;
+  gap: 4px;
+}
+
+.power-col__badge {
+  font-size: var(--t-label);
+  font-weight: 600;
+}
+
+.power-col--concentrated .power-col__badge {
+  color: var(--accent-burgundy);
+}
+
+.power-col--separated .power-col__badge {
+  color: var(--accent-forest);
+}
+
+.power-diagram-svg {
+  width: 100%;
+  height: auto;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  padding: var(--s-3);
+}
+
+.power-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: var(--s-2);
+}
+
+.power-list li {
+  position: relative;
+  padding-left: 18px;
+  font-size: var(--t-small);
+  color: var(--ink-secondary);
+  line-height: 1.5;
+}
+
+.power-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+
+.power-col--concentrated .power-list li::before {
+  background-color: var(--accent-burgundy);
+}
+
+.power-col--separated .power-list li::before {
+  background-color: var(--accent-forest);
+}
+
+@media (max-width: 820px) {
+  .power-compare {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Módulo Visual Pilar V: Flujo comparativo del Cheque Escolar
+   -------------------------------------------------------------------------- */
+.voucher-compare {
+  display: grid;
+  gap: var(--s-5);
+}
+
+.flow-track {
+  padding: var(--s-5);
+  background-color: var(--bg-paper);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  display: grid;
+  gap: var(--s-4);
+}
+
+.flow-track--traditional {
+  border-left: 3px solid var(--accent-burgundy);
+}
+
+.flow-track--friedman {
+  border-left: 3px solid var(--accent-forest);
+}
+
+.flow-track__head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--s-2);
+}
+
+.flow-track__title {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.flow-track__tag {
+  font-size: var(--t-label);
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.flow-track--traditional .flow-track__tag {
+  color: var(--accent-burgundy);
+}
+
+.flow-track--friedman .flow-track__tag {
+  color: var(--accent-forest);
+}
+
+.flow-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--s-3);
+}
+
+.flow-step {
+  position: relative;
+  padding: var(--s-4);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  display: grid;
+  gap: 6px;
+  align-content: start;
+}
+
+.flow-step__num {
+  font-size: var(--t-label);
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.flow-step__name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.flow-step__detail {
+  font-size: var(--t-label);
+  color: var(--ink-secondary);
+  line-height: 1.45;
+}
+
+.flow-step--highlight {
+  background-color: var(--accent-ochre-soft);
+  border-color: rgba(134, 87, 21, 0.35);
+}
+
+@media (max-width: 900px) {
+  .flow-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 540px) {
+  .flow-steps {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2. La dialéctica de Friedman en acción (Acordeón interactivo)
+   -------------------------------------------------------------------------- */
+.dialectic-list {
+  display: grid;
+  gap: var(--s-3);
+}
+
+.debate-item {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-md);
+  overflow: hidden;
+  transition: border-color var(--m-in) var(--m-ease);
+}
+
+.debate-item.is-open {
+  border-color: var(--accent-navy);
+}
+
+.debate-trigger {
+  width: 100%;
+  min-height: 72px;
+  padding: var(--s-4) var(--s-5);
+  background: transparent;
+  border: 0;
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr) 36px;
+  align-items: center;
+  gap: var(--s-4);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color var(--m-in) var(--m-ease);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .debate-trigger:hover {
+    background-color: rgba(26, 25, 23, 0.03);
+  }
+}
+
+.debate-trigger__num {
+  font-family: var(--font-serif);
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: var(--accent-navy);
+}
+
+.debate-trigger__text {
+  display: grid;
+  gap: 2px;
+}
+
+.debate-trigger__label {
+  font-size: var(--t-label);
+  font-weight: 500;
+  color: var(--ink-muted);
+}
+
+.debate-trigger__myth {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--ink);
+}
+
+.debate-trigger__icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+  display: grid;
+  place-items: center;
+  color: var(--ink);
+  transition: transform var(--m-panel) var(--m-ease), background-color var(--m-in) var(--m-ease), color var(--m-in) var(--m-ease);
+}
+
+.debate-item.is-open .debate-trigger__icon {
+  transform: rotate(45deg);
+  background-color: var(--accent-navy);
+  border-color: var(--accent-navy);
+  color: var(--ink-on-dark);
+}
+
+.debate-panel {
+  border-top: 1px solid var(--border);
+  padding: var(--s-5);
+  background-color: var(--bg-paper);
+}
+
+.debate-panel[hidden] {
+  display: none;
+}
+
+.debate-steps {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: var(--s-5);
+}
+
+.debate-step {
+  padding: var(--s-4) var(--s-5);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  display: grid;
+  gap: var(--s-2);
+  align-content: start;
+}
+
+.debate-step--turn {
+  border-left: 3px solid var(--accent-ochre);
+}
+
+.debate-step--econ {
+  border-left: 3px solid var(--accent-navy);
+}
+
+.debate-step__tag {
+  font-size: var(--t-label);
+  font-weight: 600;
+  color: var(--accent-ochre);
+}
+
+.debate-step--econ .debate-step__tag {
+  color: var(--accent-navy);
+}
+
+.debate-step--turn p {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.125rem;
+  line-height: 1.48;
+  color: var(--ink);
+}
+
+.debate-step--econ p {
+  font-size: 0.96875rem;
+  color: var(--ink-secondary);
+  line-height: 1.58;
+}
+
+@media (max-width: 780px) {
+  .debate-steps {
+    grid-template-columns: 1fr;
+  }
+  .debate-trigger {
+    grid-template-columns: minmax(0, 1fr) 32px;
+    padding: var(--s-4);
+  }
+  .debate-trigger__num {
+    display: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   3. Otros hitos clave de su legado (Grid limpio)
+   -------------------------------------------------------------------------- */
+.legacy-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: var(--s-5);
+}
+
+.legacy-card {
+  grid-column: span 2;
+  padding: var(--s-5);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+
+/* Últimas dos tarjetas centradas y alineadas a bordes iguales */
+.legacy-card:nth-child(4),
+.legacy-card:nth-child(5) {
+  grid-column: span 3;
+}
+
+.legacy-card__year {
+  font-size: var(--t-label);
+  font-weight: 600;
+  color: var(--accent-navy);
+}
+
+.legacy-card__title {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 500;
+  line-height: 1.28;
+  color: var(--ink);
+}
+
+.legacy-card__summary {
+  font-size: 0.95rem;
+  color: var(--ink-secondary);
+  line-height: 1.55;
+}
+
+@media (max-width: 960px) {
+  .legacy-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .legacy-card,
+  .legacy-card:nth-child(4),
+  .legacy-card:nth-child(5) {
+    grid-column: auto;
+  }
+  .legacy-card:nth-child(5) {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .legacy-grid {
+    grid-template-columns: 1fr;
+  }
+  .legacy-card:nth-child(5) {
+    grid-column: auto;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   4. Mapa de conexiones y Footer editorial
+   -------------------------------------------------------------------------- */
+.synthesis-diagram {
+  display: grid;
+  gap: var(--s-6);
+}
+
+.constants-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s-5);
+}
+
+.constant-card {
+  padding: var(--s-5);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  border-top: 3px solid var(--accent-navy);
+  border-radius: var(--r-md);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--s-4);
+}
+
+.constant-card:nth-child(2) {
+  border-top-color: var(--accent-burgundy);
+}
+
+.constant-card:nth-child(3) {
+  border-top-color: var(--accent-ochre);
+}
+
+.constant-card__num {
+  font-size: var(--t-label);
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.constant-card__title {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: var(--ink);
+  margin-top: 4px;
+}
+
+.constant-card__desc {
+  font-size: 0.95rem;
+  color: var(--ink-secondary);
+  line-height: 1.55;
+  margin-top: var(--s-2);
+}
+
+.constant-card__links {
+  padding-top: var(--s-3);
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+}
+
+.pillar-ref {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  padding: 2px 10px;
+  background-color: var(--bg-paper);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  font-size: var(--t-label);
+  font-weight: 500;
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color var(--m-in) var(--m-ease), color var(--m-in) var(--m-ease);
+}
+
+.pillar-ref:hover {
+  border-color: var(--accent-navy);
+  color: var(--accent-navy);
+}
+
+.connections-svg-wrap {
+  padding: var(--s-5);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+}
+
+@media (max-width: 900px) {
+  .constants-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .connections-svg-wrap {
+    display: none;
+  }
+}
+
+/* Footer editorial */
+.site-footer {
+  background-color: var(--bg-ink);
+  color: var(--ink-on-dark);
+  padding-block: clamp(52px, 6vw, 80px) var(--s-6);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.5fr) minmax(0, 0.8fr);
+  gap: clamp(32px, 5vw, 64px);
+  padding-bottom: var(--s-7);
+  border-bottom: 1px solid var(--border-on-dark);
+}
+
+.footer-brand {
+  display: grid;
+  gap: var(--s-3);
+  align-content: start;
+}
+
+.footer-brand__title {
+  font-family: var(--font-serif);
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: var(--ink-on-dark);
+}
+
+.footer-brand__desc {
+  font-size: var(--t-small);
+  color: var(--ink-on-dark-muted);
+  line-height: 1.6;
+  max-width: 36ch;
+}
+
+.footer-col__head {
+  font-family: var(--font-sans);
+  font-size: var(--t-label);
+  font-weight: 600;
+  color: var(--ink-on-dark-muted);
+  margin-bottom: var(--s-4);
+}
+
+.bib-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: var(--s-4);
+}
+
+.bib-item {
+  display: grid;
+  gap: 2px;
+}
+
+.bib-item__title {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--ink-on-dark);
+}
+
+.bib-item__meta {
+  font-size: var(--t-label);
+  color: var(--ink-on-dark-muted);
+  line-height: 1.45;
+}
+
+.footer-nav {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: var(--s-2);
+}
+
+.footer-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  font-size: var(--t-small);
+  color: var(--ink-on-dark-muted);
+  text-decoration: none;
+  transition: color var(--m-in) var(--m-ease);
+}
+
+.footer-nav a:hover {
+  color: var(--ink-on-dark);
+}
+
+.footer-bottom {
+  padding-top: var(--s-5);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--s-3);
+  font-size: var(--t-label);
+  color: var(--ink-on-dark-muted);
+}
+
+@media (max-width: 900px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}

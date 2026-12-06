@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Milton Friedman: guía visual de sus cinco ideas fundamentales</title>
+  <meta name="description" content="Monografía interactiva y guía de referencia rápida sobre las ideas económicas de Milton Friedman: matriz del gasto, doctrina empresarial, monetarismo, libertad política, cheque escolar y dialéctica.">
+  <meta name="theme-color" content="#F6F3EC">
+
+  <meta property="og:title" content="Milton Friedman: guía visual de sus cinco ideas fundamentales">
+  <meta property="og:description" content="Cinco pilares económicos, simuladores interactivos y debates clásicos explicados con claridad editorial en menos de un minuto cada uno.">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400..500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido</a>
+
+  <!-- Navegación fija con indicador de sección activa -->
+  <header class="site-header" id="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="#inicio" aria-label="Milton Friedman — Inicio">
+        <span class="brand__mark" aria-hidden="true">MF</span>
+        <span class="brand__name">Milton Friedman</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a class="site-nav__link is-active" href="#inicio" data-nav-section="inicio" aria-current="true">Inicio</a>
+        <a class="site-nav__link" href="#dialectica-intro" data-nav-section="dialectica-intro">Método</a>
+        <a class="site-nav__link" href="#pilares" data-nav-section="pilares">5 Pilares</a>
+        <a class="site-nav__link" href="#debates" data-nav-section="debates">Debates</a>
+        <a class="site-nav__link" href="#legado" data-nav-section="legado">Legado</a>
+        <a class="site-nav__link" href="#conexiones" data-nav-section="conexiones">Mapa</a>
+      </nav>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+        aria-label="Abrir menú de navegación"
+      >
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+    <div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
+  </header>
+
+  <!-- Panel móvil desplegable -->
+  <nav class="mobile-drawer" id="mobile-drawer" aria-label="Menú móvil" hidden>
+    <a class="mobile-drawer__link" href="#inicio" data-nav-section="inicio">
+      <span>Inicio</span>
+      <span class="mobile-drawer__meta">Portada</span>
+    </a>
+    <a class="mobile-drawer__link" href="#dialectica-intro" data-nav-section="dialectica-intro">
+      <span>El comunicador</span>
+      <span class="mobile-drawer__meta">Método y citas</span>
+    </a>
+    <a class="mobile-drawer__link" href="#pilares" data-nav-section="pilares">
+      <span>Los 5 pilares</span>
+      <span class="mobile-drawer__meta">Teorías interactivas</span>
+    </a>
+    <a class="mobile-drawer__link" href="#debates" data-nav-section="debates">
+      <span>Dialéctica en acción</span>
+      <span class="mobile-drawer__meta">4 debates clásicos</span>
+    </a>
+    <a class="mobile-drawer__link" href="#legado" data-nav-section="legado">
+      <span>Otros hitos</span>
+      <span class="mobile-drawer__meta">5 aportaciones</span>
+    </a>
+    <a class="mobile-drawer__link" href="#conexiones" data-nav-section="conexiones">
+      <span>Mapa de conexiones</span>
+      <span class="mobile-drawer__meta">Síntesis y obras</span>
+    </a>
+  </nav>
+
+  <main id="contenido-principal">
+    <!-- ====================================================================
+         SECCIÓN 0: PORTADA (HERO) Y MAPA VISUAL INICIAL
+         ==================================================================== -->
+    <section class="hero hero-enter" id="inicio" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero__grid">
+          <div class="hero__content">
+            <div class="hero__facts hero-stagger">
+              <span class="hero__fact tabular">1912–2006</span>
+              <span class="hero__fact">Premio Nobel de Economía 1976</span>
+              <span class="hero__fact">Escuela de Chicago</span>
+            </div>
+
+            <h1 id="hero-title" class="hero-stagger">
+              Milton Friedman: cinco ideas que redefinieron la economía moderna
+            </h1>
+
+            <p class="hero__lead hero-stagger">
+              Guía visual de referencia rápida para comprender, en menos de un minuto por teoría, cómo los incentivos, el dinero y la libertad de elección explican el funcionamiento de las sociedades modernas.
+            </p>
+
+            <div class="btn-row hero-stagger">
+              <a class="btn btn--primary" href="#pilar-1">
+                <span>Explorar los 5 pilares</span>
+                <svg class="btn__arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8h10m0 0L9.5 4.5M13 8l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a class="btn btn--secondary" href="#debates">
+                <span>Ver sus debates</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-portrait">
+            <img
+              src="assets/milton-friedman-portrait.jpg"
+              width="900"
+              height="1123"
+              alt="Retrato fotográfico en blanco y negro de Milton Friedman pensativo"
+            >
+          </div>
+        </div>
+
+        <!-- Mapa visual inicial para saltar directamente a cada pilar -->
+        <div class="pillar-map" aria-label="Mapa visual de los cinco pilares">
+          <p class="pillar-map__label">Acceso directo a los cinco pilares fundamentales</p>
+          <div class="pillar-map__grid">
+            <a class="pillar-jump" href="#pilar-1">
+              <span class="pillar-jump__num">I · 1980</span>
+              <span class="pillar-jump__title">Cuatro formas de gastar</span>
+              <span class="pillar-jump__hint">Matriz interactiva de incentivos</span>
+            </a>
+            <a class="pillar-jump" href="#pilar-2">
+              <span class="pillar-jump__num">II · 1970</span>
+              <span class="pillar-jump__title">Doctrina Friedman</span>
+              <span class="pillar-jump__hint">Principal, agente y beneficio</span>
+            </a>
+            <a class="pillar-jump" href="#pilar-3">
+              <span class="pillar-jump__num">III · 1963</span>
+              <span class="pillar-jump__title">Monetarismo</span>
+              <span class="pillar-jump__hint">Simulador de M · V = P · Q</span>
+            </a>
+            <a class="pillar-jump" href="#pilar-4">
+              <span class="pillar-jump__num">IV · 1962</span>
+              <span class="pillar-jump__title">Libertad económica</span>
+              <span class="pillar-jump__hint">Contrapeso al poder político</span>
+            </a>
+            <a class="pillar-jump" href="#pilar-5">
+              <span class="pillar-jump__num">V · 1955</span>
+              <span class="pillar-jump__title">Cheque escolar</span>
+              <span class="pillar-jump__hint">Financiación frente a monopolio</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         BLOQUE DESTACADO: EL MAESTRO DE LA COMUNICACIÓN Y LA DIALÉCTICA
+         ==================================================================== -->
+    <section class="band band--surface" id="dialectica-intro" aria-labelledby="rhetoric-title">
+      <div class="wrap">
+        <div class="rhetoric__grid">
+          <div class="rhetoric__copy">
+            <span class="kicker">
+              <span class="kicker__dot kicker__dot--ochre" aria-hidden="true"></span>
+              El maestro de la comunicación y la dialéctica
+            </span>
+            <h2 id="rhetoric-title">Por qué sus argumentos salieron del aula y cambiaron el debate público</h2>
+            <p>
+              Milton Friedman no solo publicó investigaciones técnicas de enorme rigor en la Universidad de Chicago; fue el economista del siglo XX que mejor supo traducir la teoría económica al lenguaje cotidiano. Frente a auditorios universitarios hostiles, platós de televisión o la célebre serie documental <em>Libertad de elegir</em> (1980), nunca elevaba la voz ni recurría a la jerga académica.
+            </p>
+            <p>
+              Su arma era la dialéctica socrática: respondía con serenidad analítica, llevaba las premisas del interlocutor hasta su reducción al absurdo y aterrizaba sistemas complejos en objetos cotidianos, como la historia del lápiz, fabricado mediante la cooperación involuntaria de miles de personas en todo el planeta sin que nadie dirija el proceso desde un despacho central.
+            </p>
+          </div>
+
+          <div class="rhetoric__portrait">
+            <img
+              src="assets/milton-friedman-1976.jpg"
+              width="671"
+              height="899"
+              alt="Milton Friedman hablando durante una intervención pública en 1976"
+            >
+          </div>
+        </div>
+
+        <!-- 3 claves de su estilo argumentativo -->
+        <div class="rhetoric-keys" aria-label="Tres claves del estilo argumentativo de Milton Friedman">
+          <article class="rhetoric-key">
+            <span class="rhetoric-key__index">Clave 01</span>
+            <h3 class="rhetoric-key__title">Separar intenciones de resultados</h3>
+            <p class="rhetoric-key__body">
+              Aceptaba la buena voluntad del oponente para centrar el examen en las consecuencias medibles: una medida bien intencionada suele producir efectos contrarios a los prometidos.
+            </p>
+          </article>
+
+          <article class="rhetoric-key">
+            <span class="rhetoric-key__index">Clave 02</span>
+            <h3 class="rhetoric-key__title">Cambiar el marco con una pregunta directa</h3>
+            <p class="rhetoric-key__body">
+              En lugar de encadenar discursos largos, lanzaba una pregunta breve que obligaba al interlocutor a contrastar su afirmación con la realidad empírica o con un caso límite.
+            </p>
+          </article>
+
+          <article class="rhetoric-key">
+            <span class="rhetoric-key__index">Clave 03</span>
+            <h3 class="rhetoric-key__title">Usar ejemplos concretos frente a abstracciones</h3>
+            <p class="rhetoric-key__body">
+              Sustituía conceptos opacos por escenas reconocibles: un lápiz de madera, una cena pagada con tarjeta de empresa o una familia atrapada en el colegio de su código postal.
+            </p>
+          </article>
+        </div>
+
+        <!-- 4 citas célebres con contexto (renderizadas desde js/data.js con fallback inicial) -->
+        <div class="quotes-block">
+          <h3 class="quotes-block__title">Cuatro citas célebres en su contexto</h3>
+          <div class="quotes-grid" id="quotes-grid">
+            <figure class="quote-card">
+              <blockquote class="quote-card__text">«Uno de los grandes errores consiste en juzgar las políticas y los programas por sus intenciones en lugar de por sus resultados.»</blockquote>
+              <figcaption class="quote-card__meta">
+                <span class="quote-card__source">Entrevista con Richard Heffner, The Open Mind (1975)</span>
+                <span class="quote-card__context">Regla central de su método: una ley bien intencionada puede dañar precisamente al grupo que prometía proteger.</span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote class="quote-card__text">«La inflación es siempre y en todo lugar un fenómeno monetario.»</blockquote>
+              <figcaption class="quote-card__meta">
+                <span class="quote-card__source">La contrarrevolución en la teoría monetaria (1970)</span>
+                <span class="quote-card__context">Síntesis de décadas de investigación histórica junto a Anna Schwartz sobre la evolución del dinero y los precios.</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECCIÓN 1: LOS 5 PILARES FUNDAMENTALES (BLOQUE PROTAGONISTA)
+         ==================================================================== -->
+    <div id="pilares" class="pillars-intro">
+      <div class="wrap pillars-intro__inner">
+        <div>
+          <span class="kicker" style="color: var(--ink-on-dark-muted);">
+            <span class="kicker__dot" style="background-color: var(--ink-on-dark);" aria-hidden="true"></span>
+            Bloque protagonista · Anatomía uniforme en 5 pasos
+          </span>
+          <h2 style="margin-top: 8px;">Los cinco pilares fundamentales</h2>
+        </div>
+        <p class="pillars-intro__sub">
+          Cada teoría sigue el mismo esquema de lectura rápida: idea en una frase, explicación directa, módulo visual o interactivo, ejemplo cotidiano y el matiz clave que suele olvidarse.
+        </p>
+      </div>
+    </div>
+
+    <!-- PILAR I: LA MATRIZ DE LAS CUATRO FORMAS DE GASTAR EL DINERO -->
+    <section class="pillar pillar--paper" id="pilar-1" aria-labelledby="pilar-1-title">
+      <div class="wrap">
+        <header class="pillar__header">
+          <div>
+            <div class="pillar__meta">
+              <span>Pilar I</span>
+              <span aria-hidden="true">·</span>
+              <span class="tabular">1980</span>
+            </div>
+            <h2 id="pilar-1-title">La matriz de las cuatro formas de gastar el dinero</h2>
+          </div>
+          <span class="pillar__source">Libertad de elegir (1980)</span>
+        </header>
+
+        <!-- 1. La idea en una frase -->
+        <div class="pillar__thesis-block">
+          <span class="pillar__step-label">1 · La idea en una frase</span>
+          <p class="pillar__thesis">
+            La eficiencia de cualquier gasto depende de quién paga la factura y quién disfruta el resultado.
+          </p>
+        </div>
+
+        <!-- 2. Explicación directa -->
+        <div class="pillar__explanation">
+          <p>
+            Cada vez que se gasta dinero en la economía, existen solo cuatro combinaciones posibles según el origen de los fondos (propios o ajenos) y el destinatario del beneficio (uno mismo u otra persona). Esa posición determina automáticamente cuánto empeño pondrá quien decide en ahorrar y en exigir calidad.
+          </p>
+          <p>
+            Cuando gastas tu propio dinero en ti mismo (Cuadrante I), ambos incentivos son máximos. A medida que te alejas hacia el Cuadrante IV (gastar dinero de otros en otras personas), el vínculo entre esfuerzo económico y satisfacción se rompe, generando sobrecostes y servicios mediocres.
+          </p>
+        </div>
+
+        <!-- 3. Módulo interactivo: Matriz 2×2 -->
+        <div class="plate" aria-label="Matriz interactiva de las cuatro formas de gastar el dinero">
+          <div class="plate__header">
+            <h3 class="plate__title">Explora los cuatro cuadrantes de incentivos</h3>
+            <span class="plate__instruction">Haz clic o pasa el cursor por cada cuadrante para comparar coste y calidad</span>
+          </div>
+
+          <div class="matrix-layout">
+            <div class="matrix-grid" role="grid" aria-label="Matriz dos por dos de gasto">
+              <div class="matrix-axis" aria-hidden="true"></div>
+              <div class="matrix-axis matrix-axis--col" role="columnheader">En ti mismo</div>
+              <div class="matrix-axis matrix-axis--col" role="columnheader">En otros</div>
+
+              <div class="matrix-axis matrix-axis--row" role="rowheader">Tu dinero</div>
+
+              <button type="button" class="matrix-cell is-active" data-quadrant="q1" aria-pressed="true">
+                <span class="matrix-cell__top">
+                  <span class="matrix-cell__id">Cuadrante I</span>
+                  <span class="matrix-cell__tag">Máxima eficiencia</span>
+                </span>
+                <span class="matrix-cell__title">Tu dinero en ti mismo</span>
+                <span class="matrix-cell__mini">
+                  <span><i class="dot-level dot-level--high" aria-hidden="true"></i>Coste</span>
+                  <span><i class="dot-level dot-level--high" aria-hidden="true"></i>Calidad</span>
+                </span>
+              </button>
+
+              <button type="button" class="matrix-cell" data-quadrant="q2" aria-pressed="false">
+                <span class="matrix-cell__top">
+                  <span class="matrix-cell__id">Cuadrante II</span>
+                  <span class="matrix-cell__tag">Regalo</span>
+                </span>
+                <span class="matrix-cell__title">Tu dinero en otros</span>
+                <span class="matrix-cell__mini">
+                  <span><i class="dot-level dot-level--high" aria-hidden="true"></i>Coste</span>
+                  <span><i class="dot-level dot-level--mid" aria-hidden="true"></i>Calidad</span>
+                </span>
+              </button>
+
+              <div class="matrix-axis matrix-axis--row" role="rowheader">Dinero de otros</div>
+
+              <button type="button" class="matrix-cell" data-quadrant="q3" aria-pressed="false">
+                <span class="matrix-cell__top">
+                  <span class="matrix-cell__id">Cuadrante III</span>
+                  <span class="matrix-cell__tag">Gasto corporativo</span>
+                </span>
+                <span class="matrix-cell__title">Dinero de otros en ti</span>
+                <span class="matrix-cell__mini">
+                  <span><i class="dot-level dot-level--low" aria-hidden="true"></i>Coste</span>
+                  <span><i class="dot-level dot-level--high" aria-hidden="true"></i>Calidad</span>
+                </span>
+              </button>
+
+              <button type="button" class="matrix-cell" data-quadrant="q4" aria-pressed="false">
+                <span class="matrix-cell__top">
+                  <span class="matrix-cell__id">Cuadrante IV</span>
+                  <span class="matrix-cell__tag">Gasto público</span>
+                </span>
+                <span class="matrix-cell__title">Dinero de otros en otros</span>
+                <span class="matrix-cell__mini">
+                  <span><i class="dot-level dot-level--low" aria-hidden="true"></i>Coste</span>
+                  <span><i class="dot-level dot-level--low" aria-hidden="true"></i>Calidad</span>
+                </span>
+              </button>
+            </div>
+
+            <!-- Panel inspector en vivo -->
+            <div class="matrix-detail" id="matrix-detail" aria-live="polite">
+              <div class="matrix-detail__head">
+                <span class="matrix-detail__kicker" id="md-roman">Cuadrante I</span>
+                <h4 class="matrix-detail__title" id="md-title">Tu dinero en ti mismo</h4>
+                <span class="matrix-detail__subtitle" id="md-axis">Dinero propio · Beneficiario: tú</span>
+              </div>
+
+              <div class="meters">
+                <div class="meter">
+                  <div class="meter__row">
+                    <span class="meter__label">Incentivo a ahorrar (control del coste)</span>
+                    <span class="meter__value tabular" id="md-cost-label">Muy alto</span>
+                  </div>
+                  <div class="meter__track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="96" id="md-cost-bar-wrap" aria-label="Incentivo a ahorrar">
+                    <div class="meter__fill meter__fill--high" id="md-cost-fill" style="width: 96%;"></div>
+                  </div>
+                </div>
+
+                <div class="meter">
+                  <div class="meter__row">
+                    <span class="meter__label">Incentivo a exigir calidad (valor recibido)</span>
+                    <span class="meter__value tabular" id="md-quality-label">Muy alto</span>
+                  </div>
+                  <div class="meter__track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="96" id="md-quality-bar-wrap" aria-label="Incentivo a exigir calidad">
+                    <div class="meter__fill meter__fill--high" id="md-quality-fill" style="width: 96%;"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="matrix-detail__example">
+                <strong id="md-example-title">Ejemplo · Tu compra semanal en el mercado</strong>
+                <p id="md-example-body">Comparas precios, revisas la fecha de caducidad y eliges exactamente lo que valoras. Cada euro que ahorras se queda en tu bolsillo y cada error lo pagas tú.</p>
+                <p id="md-diagnosis" style="font-weight: 500; color: var(--ink);">Máxima eficiencia: quien paga el coste y quien disfruta el valor son la misma persona.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 y 5. Ejemplo cotidiano y El matiz que suele omitirse -->
+        <div class="pillar__footnotes">
+          <aside class="callout">
+            <span class="callout__label">4 · Ejemplo cotidiano</span>
+            <p class="callout__text">
+              Cuando compras un abrigo para ti, revisas tejidos y precios en tres tiendas. Si compras un regalo (Cuadrante II), cuidas el presupuesto pero quizá no aciertes la talla. Si viajas con dietas de empresa (Cuadrante III), eliges un hotel mejor que si lo pagaras tú. Y si un organismo central adjudica contratos para terceros (Cuadrante IV), se acumulan sobrecostes y trámites.
+            </p>
+          </aside>
+
+          <aside class="callout callout--nuance">
+            <span class="callout__label">5 · El matiz que suele omitirse</span>
+            <p class="callout__text">
+              Friedman no hace una crítica moral a los funcionarios ni supone que los empleados públicos sean menos honestos que los privados. Señala un problema estructural de incentivos (relación principal-agente): cualquier persona, por brillante y bienintencionada que sea, gestiona con menos precisión cuando no soporta el coste ni consume el resultado.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILAR II: LA DOCTRINA FRIEDMAN -->
+    <section class="pillar pillar--surface" id="pilar-2" aria-labelledby="pilar-2-title">
+      <div class="wrap">
+        <header class="pillar__header">
+          <div>
+            <div class="pillar__meta">
+              <span>Pilar II</span>
+              <span aria-hidden="true">·</span>
+              <span class="tabular">1970</span>
+            </div>
+            <h2 id="pilar-2-title">La Doctrina Friedman: el objetivo de la empresa</h2>
+          </div>
+          <span class="pillar__source">The New York Times Magazine (13 de septiembre de 1970)</span>
+        </header>
+
+        <!-- 1. La idea en una frase -->
+        <div class="pillar__thesis-block">
+          <span class="pillar__step-label">1 · La idea en una frase</span>
+          <p class="pillar__thesis">
+            La responsabilidad social de la empresa es aumentar sus beneficios para los accionistas respetando las reglas del juego.
+          </p>
+        </div>
+
+        <!-- 2. Explicación directa -->
+        <div class="pillar__explanation">
+          <p>
+            En una sociedad anónima, un directivo no es el dueño del capital: es un empleado contratado por los accionistas para gestionar su dinero. Cuando ese ejecutivo destina fondos corporativos a causas políticas o filantrópicas ajenas al negocio, está gastando dinero de otros (accionistas, clientes o trabajadores) en terceros, cayendo de lleno en el Cuadrante IV.
+          </p>
+          <p>
+            Además, argumentaba Friedman, el directivo carece de legitimidad democrática para decidir qué causas sociales merecen financiación. Si una empresa genera beneficios limpios y los reparte, cada accionista, cliente y empleado queda libre para donar su propio dinero a las causas que considere justas.
+          </p>
+        </div>
+
+        <!-- 3. Módulo visual: Esquema Principal -> Agente -->
+        <div class="plate" aria-label="Esquema de la relación Principal-Agente en la Doctrina Friedman">
+          <div class="plate__header">
+            <h3 class="plate__title">Relación Principal (Accionistas) → Agente (Directivo)</h3>
+            <span class="plate__instruction">Dos rutas ante un mismo capital corporativo</span>
+          </div>
+
+          <div class="pa-diagram">
+            <div class="pa-row">
+              <div class="pa-node pa-node--principal">
+                <span class="pa-node__role">Principal · Propietarios</span>
+                <span class="pa-node__title">Accionistas</span>
+                <span class="pa-node__desc">Aportan el capital y asumen el riesgo financiero. Contratan a un gestor con un mandato específico.</span>
+              </div>
+
+              <div class="pa-arrow" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                  <path d="M5 14h18m0 0-5.5-5.5M23 14l-5.5 5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+
+              <div class="pa-node pa-node--agent">
+                <span class="pa-node__role">Agente · Gestor contratado</span>
+                <span class="pa-node__title">Directivo (CEO)</span>
+                <span class="pa-node__desc">Administra recursos que no son suyos. Debe rendir cuentas del uso del capital confiado.</span>
+              </div>
+
+              <div class="pa-arrow" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                  <path d="M5 14h18m0 0-5.5-5.5M23 14l-5.5 5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+
+              <div class="pa-node">
+                <span class="pa-node__role">Decisión crítica</span>
+                <span class="pa-node__title">¿Cómo emplea los fondos?</span>
+                <span class="pa-node__desc">Cumplir el mandato empresarial dentro de la ley o actuar como recaudador y político sin voto.</span>
+              </div>
+            </div>
+
+            <div class="pa-split">
+              <div class="pa-node pa-node--outcome-good">
+                <span class="pa-node__role">Ruta A · Mandato fiduciario (Cuadrante I delegado)</span>
+                <span class="pa-node__title">Crear valor y maximizar beneficios dentro de la ley</span>
+                <span class="pa-node__desc">Compite con mejores productos, paga impuestos y reparte dividendos. Cada propietario decide después a qué causas sociales destina su propio dinero.</span>
+              </div>
+
+              <div class="pa-node pa-node--outcome-bad">
+                <span class="pa-node__role">Ruta B · Desvío al Cuadrante IV (sin mandato democrático)</span>
+                <span class="pa-node__title">Desviar fondos a fines ajenos al negocio</span>
+                <span class="pa-node__desc">El CEO impone un «impuesto privado» a accionistas, clientes o salarios para financiar sus propias preferencias ideológicas sin haber sido elegido por los ciudadanos.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 y 5. Ejemplo cotidiano y El matiz que suele omitirse -->
+        <div class="pillar__footnotes">
+          <aside class="callout">
+            <span class="callout__label">4 · Ejemplo cotidiano</span>
+            <p class="callout__text">
+              Si contratas a un gestor para administrar tus ahorros de jubilación, esperas que invierta con prudencia para hacerlos crecer. Si ese gestor decidiera donar un 15 % de tu fondo a una causa que a él le entusiasma sin pedirte permiso, estaría infringiendo su deber fiduciario, por noble que fuese esa causa.
+            </p>
+          </aside>
+
+          <aside class="callout callout--nuance">
+            <span class="callout__label">5 · El matiz que suele omitirse</span>
+            <p class="callout__text">
+              A menudo se cita el titular truncado como si avalara el «todo vale». Friedman fijó el límite de forma explícita en el mismo ensayo: buscar beneficios <strong>siempre dentro de las reglas básicas de la sociedad (la ley y la costumbre ética) y en competencia abierta y libre, sin engaño ni fraude</strong>.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILAR III: TEORÍA CUANTITATIVA DEL DINERO Y MONETARISMO -->
+    <section class="pillar pillar--paper" id="pilar-3" aria-labelledby="pilar-3-title">
+      <div class="wrap">
+        <header class="pillar__header">
+          <div>
+            <div class="pillar__meta">
+              <span>Pilar III</span>
+              <span aria-hidden="true">·</span>
+              <span class="tabular">1963</span>
+            </div>
+            <h2 id="pilar-3-title">Teoría cuantitativa del dinero y Monetarismo</h2>
+          </div>
+          <span class="pillar__source">Una historia monetaria de los Estados Unidos (1963)</span>
+        </header>
+
+        <!-- 1. La idea en una frase -->
+        <div class="pillar__thesis-block">
+          <span class="pillar__step-label">1 · La idea en una frase</span>
+          <p class="pillar__thesis">
+            «La inflación es siempre y en todo lugar un fenómeno monetario»: los precios suben cuando el dinero crece más rápido que los bienes.
+          </p>
+        </div>
+
+        <!-- 2. Explicación directa -->
+        <div class="pillar__explanation">
+          <p>
+            Junto a Anna Schwartz, Friedman demostró con un siglo de series históricas que la estabilidad económica depende decisivamente de la política monetaria. Si un banco central expande con rapidez la cantidad de dinero en circulación (<em>M</em>) mientras la economía produce la misma cantidad de bienes y servicios (<em>Q</em>), cada unidad monetaria vale menos y los precios generales (<em>P</em>) aumentan para absorber el exceso.
+          </p>
+          <p>
+            Por ello defendió sustituir las intervenciones discrecionales de corto plazo por reglas claras y previsibles: hacer crecer la masa monetaria a un ritmo constante y moderado, alineado con el crecimiento real de la producción, evitando tanto episodios inflacionarios como contracciones bruscas como la que agravó la Gran Depresión de 1929.
+          </p>
+        </div>
+
+        <!-- 3. Módulo interactivo: Simulador M·V = P·Q -->
+        <div class="plate" aria-label="Simulador interactivo de la ecuación cuantitativa del dinero">
+          <div class="plate__header">
+            <h3 class="plate__title">Simulador de la ecuación cuantitativa: M · V = P · Q</h3>
+            <span class="plate__instruction">Desliza la oferta monetaria (M) y observa el efecto inmediato en los precios (P) y tu poder adquisitivo</span>
+          </div>
+
+          <div class="monetary-sim">
+            <div class="equation-board" aria-live="polite">
+              <div class="eq-var eq-var--m">
+                <span class="eq-var__symbol">M</span>
+                <span class="eq-var__val tabular" id="eq-m">100</span>
+                <span class="eq-var__name">Oferta monetaria</span>
+              </div>
+
+              <span class="eq-op" aria-hidden="true">×</span>
+
+              <div class="eq-var eq-var--const">
+                <span class="eq-var__symbol">V</span>
+                <span class="eq-var__val tabular" id="eq-v">1,0</span>
+                <span class="eq-var__name">Velocidad (estable)</span>
+              </div>
+
+              <span class="eq-op" aria-hidden="true">=</span>
+
+              <div class="eq-var eq-var--p">
+                <span class="eq-var__symbol">P</span>
+                <span class="eq-var__val tabular" id="eq-p">1,00</span>
+                <span class="eq-var__name">Nivel de precios</span>
+              </div>
+
+              <span class="eq-op" aria-hidden="true">×</span>
+
+              <div class="eq-var eq-var--const">
+                <span class="eq-var__symbol">Q</span>
+                <span class="eq-var__val tabular" id="eq-q">100</span>
+                <span class="eq-var__name">Producción real</span>
+              </div>
+            </div>
+
+            <div class="sim-controls-grid">
+              <div class="sim-control-box">
+                <div class="slider-header">
+                  <label class="slider-label" for="money-slider">Oferta monetaria en circulación (M)</label>
+                  <span class="slider-readout tabular" id="slider-readout">100 u.m. (Base)</span>
+                </div>
+
+                <input
+                  type="range"
+                  id="money-slider"
+                  class="sim-range"
+                  min="100"
+                  max="300"
+                  step="10"
+                  value="100"
+                >
+
+                <div class="sim-presets" role="group" aria-label="Escenarios rápidos de emisión monetaria">
+                  <button type="button" class="chip-btn is-active" data-m-preset="100">Base (100)</button>
+                  <button type="button" class="chip-btn" data-m-preset="150">Expansión +50%</button>
+                  <button type="button" class="chip-btn" data-m-preset="200">Doble emisión (×2)</button>
+                  <button type="button" class="chip-btn" data-m-preset="300">Emisión severa (×3)</button>
+                </div>
+
+                <label class="sim-toggle" for="output-toggle">
+                  <input type="checkbox" id="output-toggle">
+                  <span>Simular que la producción real (<strong>Q</strong>) también crece a la mitad del ritmo de M</span>
+                </label>
+              </div>
+
+              <div class="sim-impact" aria-live="polite">
+                <div class="impact-metrics">
+                  <div class="impact-stat">
+                    <span class="impact-stat__label">Inflación acumulada (P)</span>
+                    <span class="impact-stat__num tabular" id="sim-inflation">0 %</span>
+                  </div>
+                  <div class="impact-stat">
+                    <span class="impact-stat__label">Poder adquisitivo de 100 u.m.</span>
+                    <span class="impact-stat__num tabular" id="sim-power">100 %</span>
+                  </div>
+                </div>
+
+                <div class="basket-visual">
+                  <div class="basket-visual__label">
+                    <span>Cesta de 10 productos que compras con 100 u.m.</span>
+                    <span class="tabular" id="sim-basket-count">10 de 10 bienes</span>
+                  </div>
+                  <div class="basket-units" id="basket-units" aria-hidden="true">
+                    <span class="basket-unit"></span>
+                    <span class="basket-unit"></span>
+                    <span class="basket-unit"></span>
+                    <span class="basket-unit"></span>
+                    <span class="basket-unit"></span>
+                    <span class="basket-unit"></span>
+                    <span class="basket-unit"></span>
+                    <span class="basket-unit"></span>
+                    <span class="basket-unit"></span>
+                    <span class="basket-unit"></span>
+                  </div>
+                </div>
+
+                <p class="sim-summary" id="sim-summary">
+                  Con dinero y producción equilibrados, el nivel de precios permanece estable (1,00) y tu billete conserva íntegro su poder de compra.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 y 5. Ejemplo cotidiano y El matiz que suele omitirse -->
+        <div class="pillar__footnotes">
+          <aside class="callout">
+            <span class="callout__label">4 · Ejemplo cotidiano</span>
+            <p class="callout__text">
+              Imagina una subasta de diez sillas donde los asistentes tienen en total 1.000 euros: el precio medio será de 100 euros por silla. Si antes de empezar alguien reparte 1.000 euros adicionales a los mismos asistentes sin añadir ni una sola silla nueva, nadie será más rico en muebles; simplemente cada silla pasará a costar 200 euros.
+            </p>
+          </aside>
+
+          <aside class="callout callout--nuance">
+            <span class="callout__label">5 · El matiz que suele omitirse</span>
+            <p class="callout__text">
+              La inflación sostenida no la causan la avaricia repentina de los comercios, los sindicatos ni las malas cosechas puntuales (que alteran precios relativos, no el nivel general). Solo existe inflación persistente cuando la cantidad de dinero crece por encima de la producción real de bienes y servicios.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILAR IV: LIBERTAD ECONÓMICA COMO BASE DE LA LIBERTAD POLÍTICA -->
+    <section class="pillar pillar--surface" id="pilar-4" aria-labelledby="pilar-4-title">
+      <div class="wrap">
+        <header class="pillar__header">
+          <div>
+            <div class="pillar__meta">
+              <span>Pilar IV</span>
+              <span aria-hidden="true">·</span>
+              <span class="tabular">1962</span>
+            </div>
+            <h2 id="pilar-4-title">Libertad económica como base de la libertad política</h2>
+          </div>
+          <span class="pillar__source">Capitalismo y libertad (1962)</span>
+        </header>
+
+        <!-- 1. La idea en una frase -->
+        <div class="pillar__thesis-block">
+          <span class="pillar__step-label">1 · La idea en una frase</span>
+          <p class="pillar__thesis">
+            La libertad económica es una condición necesaria, aunque no suficiente, para que exista libertad política real.
+          </p>
+        </div>
+
+        <!-- 2. Explicación directa -->
+        <div class="pillar__explanation">
+          <p>
+            Si el Estado concentra al mismo tiempo el poder político y el control de la economía (empleos, imprentas, vivienda, financiación y licencias), la disidencia se vuelve prácticamente imposible. Un ciudadano no puede criticar con libertad a un gobierno que es, simultáneamente, su único empleador y el dueño de todos los medios para difundir ideas.
+          </p>
+          <p>
+            El mercado libre actúa como un contrapeso estructural al poder político: dispersa la riqueza y la toma de decisiones entre millones de agentes independientes. Así, quien defiende una postura impopular puede ganarse la vida, alquilar una sala o financiar un periódico sin depender del permiso de las autoridades.
+          </p>
+        </div>
+
+        <!-- 3. Módulo visual: Diagrama comparativo Poder concentrado vs Poder separado -->
+        <div class="plate" aria-label="Diagrama comparativo entre poder concentrado y poder separado">
+          <div class="plate__header">
+            <h3 class="plate__title">Arquitectura del poder: monopolio estatal frente a contrapeso económico</h3>
+            <span class="plate__instruction">Comparativa estructural de dónde reside la capacidad de disentir</span>
+          </div>
+
+          <div class="power-compare">
+            <!-- Columna 1: Poder concentrado -->
+            <div class="power-col power-col--concentrated">
+              <div class="power-col__head">
+                <span class="power-col__badge">Polo A · Poder concentrado</span>
+                <h4>El Estado controla política y economía</h4>
+              </div>
+
+              <svg class="power-diagram-svg" viewBox="0 0 420 190" role="img" aria-label="Esquema de poder concentrado: un único nodo estatal controla empleo, prensa y capital dejando al ciudadano sin autonomía">
+                <rect x="130" y="14" width="160" height="44" rx="6" fill="#7B222E"/>
+                <text x="210" y="34" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-size="12" font-weight="600" fill="#F6F3EC">ESTADO ÚNICO</text>
+                <text x="210" y="49" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-size="10.5" fill="#F3E4E6">Poder político + económico</text>
+
+                <path d="M170 58 L75 104 M210 58 L210 104 M250 58 L345 104" stroke="#7B222E" stroke-width="1.6" stroke-dasharray="4 3"/>
+
+                <rect x="20" y="106" width="110" height="32" rx="4" fill="#F3E4E6" stroke="#7B222E" stroke-width="1"/>
+                <text x="75" y="126" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-size="11" font-weight="500" fill="#1A1917">Empleo único</text>
+
+                <rect x="155" y="106" width="110" height="32" rx="4" fill="#F3E4E6" stroke="#7B222E" stroke-width="1"/>
+                <text x="210" y="126" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-size="11" font-weight="500" fill="#1A1917">Prensa y papel</text>
+
+                <rect x="290" y="106" width="110" height="32" rx="4" fill="#F3E4E6" stroke="#7B222E" stroke-width="1"/>
+                <text x="345" y="126" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-size="11" font-weight="500" fill="#1A1917">Capital y crédito</text>
+
+                <rect x="95" y="154" width="230" height="24" rx="4" fill="#1A1917" fill-opacity="0.06"/>
+                <text x="210" y="170" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-size="11" font-weight="600" fill="#7B222E">Disidencia anulada por dependencia material</text>
+              </svg>
+
+              <ul class="power-list">
+                <li>Un solo centro concentra coerción legal y sustento diario.</li>
+                <li>Oponerse al gobierno implica arriesgar trabajo, ingresos y voz pública.</li>
+                <li>Las minorías ideológicas carecen de refugio económico independiente.</li>
+              </ul>
+            </div>
+
+            <!-- Columna 2: Poder separado -->
+            <div class="power-col power-col--separated">
+              <div class="power-col__head">
+                <span class="power-col__badge">Polo B · Poder separado</span>
+                <h4>El mercado actúa como contrapeso independiente</h4>
+              </div>
+
+              <svg class="power-diagram-svg" viewBox="0 0 420 190" role="img" aria-label="Esquema de poder separado: el poder político y el mercado libre operan en esferas distintas que se equilibran y protegen al ciudadano">
+                <rect x="24" y="18" width="144" height="44" rx="6" fill="#1C3557"/>
+                <text x="96" y="38" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-size="12" font-weight="600" fill="#F6F3EC">PODER POLÍTICO</text>
+                <text x="96" y="53" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-size="10.5" fill="#E5EBF2">Reglas y arbitraje</text>
+
+                <rect x="252" y="18" width="144" height="44" rx="6" fill="#1F513B"/>
+                <text x="324" y="38" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-size="12" font-weight="600" fill="#F6F3EC">MERCADO LIBRE</text>
+                <text x="324" y="53" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-size="10.5" fill="#E2EFE8">Poder económico disperso</text>
+
+                <path d="M174 40 L246 40" stroke="#58544D" stroke-width="1.6"/>
+                <path d="M180 35 L174 40 L180 45 M240 35 L246 40 L240 45" stroke="#58544D" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+                <text x="210" y="30" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-size="10" font-weight="600" fill="#58544D">Contrapeso</text>
+
+                <path d="M324 62 L210 104 M324 62 L324 104 M276 62 L96 104" stroke="#1F513B" stroke-width="1.4"/>
+
+                <rect x="20" y="106" width="110" height="32" rx="4" fill="#E2EFE8" stroke="#1F513B" stroke-width="1"/>
+                <text x="75" y="126" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-size="11" font-weight="500" fill="#1A1917">Múltiples empleos</text>
+
+                <rect x="155" y="106" width="110" height="32" rx="4" fill="#E2EFE8" stroke="#1F513B" stroke-width="1"/>
+                <text x="210" y="126" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-size="11" font-weight="500" fill="#1A1917">Medios privados</text>
+
+                <rect x="290" y="106" width="110" height="32" rx="4" fill="#E2EFE8" stroke="#1F513B" stroke-width="1"/>
+                <text x="345" y="126" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-size="11" font-weight="500" fill="#1A1917">Patrimonio propio</text>
+
+                <rect x="75" y="154" width="270" height="24" rx="4" fill="#1F513B" fill-opacity="0.1"/>
+                <text x="210" y="170" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-size="11" font-weight="600" fill="#1F513B">Autonomía material que protege la libertad civil</text>
+              </svg>
+
+              <ul class="power-list">
+                <li>Miles de empleadores, editoriales y mecenas compiten entre sí.</li>
+                <li>La impopularidad política no condena al silencio ni a la ruina económica.</li>
+                <li>La propiedad y el intercambio voluntario limitan los abusos del Estado.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 y 5. Ejemplo cotidiano y El matiz que suele omitirse -->
+        <div class="pillar__footnotes">
+          <aside class="callout">
+            <span class="callout__label">4 · Ejemplo cotidiano</span>
+            <p class="callout__text">
+              Durante el macartismo en EE. UU., guionistas y académicos vetados en instituciones oficiales pudieron seguir trabajando con seudónimo para productoras privadas o publicar en pequeñas editoriales. En un régimen donde el Estado es el único empleador y dueño de las imprentas, esa salida independiente desaparece.
+            </p>
+          </aside>
+
+          <aside class="callout callout--nuance">
+            <span class="callout__label">5 · El matiz que suele omitirse</span>
+            <p class="callout__text">
+              Friedman nunca afirmó que el capitalismo garantizara automáticamente la democracia: reconoció que han existido regímenes autoritarios con amplias libertades de mercado. Su tesis histórica es asimétrica: <strong>puede haber libertad económica sin libertad política plena, pero ninguna sociedad políticamente libre ha sobrevivido sin libertad económica</strong>.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILAR V: EL CHEQUE ESCOLAR (SCHOOL VOUCHERS) -->
+    <section class="pillar pillar--paper" id="pilar-5" aria-labelledby="pilar-5-title">
+      <div class="wrap">
+        <header class="pillar__header">
+          <div>
+            <div class="pillar__meta">
+              <span>Pilar V</span>
+              <span aria-hidden="true">·</span>
+              <span class="tabular">1955</span>
+            </div>
+            <h2 id="pilar-5-title">El cheque escolar (School Vouchers)</h2>
+          </div>
+          <span class="pillar__source">The Role of Government in Education (1955)</span>
+        </header>
+
+        <!-- 1. La idea en una frase -->
+        <div class="pillar__thesis-block">
+          <span class="pillar__step-label">1 · La idea en una frase</span>
+          <p class="pillar__thesis">
+            El Estado puede financiar la educación básica con impuestos sin necesidad de gestionar en monopolio todos los colegios.
+          </p>
+        </div>
+
+        <!-- 2. Explicación directa -->
+        <div class="pillar__explanation">
+          <p>
+            Friedman distinguió dos funciones que suelen confundirse: <strong>financiar</strong> un servicio y <strong>proveerlo</strong> directamente. En el modelo tradicional, el presupuesto se entrega al colegio público asignado por zona de residencia; si el centro funciona mal, las familias adineradas se mudan o pagan un colegio privado, mientras las familias con menos ingresos quedan atrapadas.
+          </p>
+          <p>
+            Su alternativa consiste en entregar el presupuesto educativo directamente a cada familia en forma de un vale o cheque escolar canjeable en cualquier centro acreditado, público o privado. Al seguir el dinero al alumno, los colegios deben competir en calidad docente para atraer y retener estudiantes.
+          </p>
+        </div>
+
+        <!-- 3. Módulo visual: Diagrama de flujo comparativo -->
+        <div class="plate" aria-label="Diagrama de flujo comparativo entre el modelo educativo tradicional y el cheque escolar">
+          <div class="plate__header">
+            <h3 class="plate__title">Flujo de financiación y poder de elección en educación</h3>
+            <span class="plate__instruction">Compara quién recibe los fondos y ante quién responde cada centro</span>
+          </div>
+
+          <div class="voucher-compare">
+            <!-- Modelo tradicional -->
+            <div class="flow-track flow-track--traditional">
+              <div class="flow-track__head">
+                <h4 class="flow-track__title">Modelo tradicional: financiación ligada a la administración</h4>
+                <span class="flow-track__tag">Monopolio por código postal</span>
+              </div>
+              <div class="flow-steps">
+                <div class="flow-step">
+                  <span class="flow-step__num">Paso 1</span>
+                  <span class="flow-step__name">Impuestos</span>
+                  <span class="flow-step__detail">Los contribuyentes financian la educación pública.</span>
+                </div>
+                <div class="flow-step">
+                  <span class="flow-step__num">Paso 2</span>
+                  <span class="flow-step__name">Administración central</span>
+                  <span class="flow-step__detail">El organismo gestiona presupuestos, plazas y criterios.</span>
+                </div>
+                <div class="flow-step">
+                  <span class="flow-step__num">Paso 3</span>
+                  <span class="flow-step__name">Colegio asignado por zona</span>
+                  <span class="flow-step__detail">Cada familia queda adscrita al centro de su barrio.</span>
+                </div>
+                <div class="flow-step">
+                  <span class="flow-step__num">Paso 4</span>
+                  <span class="flow-step__name">Demanda cautiva</span>
+                  <span class="flow-step__detail">El centro conserva su presupuesto aunque caiga el nivel educativo.</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Modelo Friedman -->
+            <div class="flow-track flow-track--friedman">
+              <div class="flow-track__head">
+                <h4 class="flow-track__title">Modelo Friedman: financiación pública + provisión competitiva</h4>
+                <span class="flow-track__tag">El dinero sigue al alumno</span>
+              </div>
+              <div class="flow-steps">
+                <div class="flow-step">
+                  <span class="flow-step__num">Paso 1</span>
+                  <span class="flow-step__name">Impuestos</span>
+                  <span class="flow-step__detail">Se mantiene intacta la financiación pública de la educación básica.</span>
+                </div>
+                <div class="flow-step flow-step--highlight">
+                  <span class="flow-step__num">Paso 2</span>
+                  <span class="flow-step__name">Cheque directo a la familia</span>
+                  <span class="flow-step__detail">Cada estudiante recibe un vale educativo equivalente al coste por plaza.</span>
+                </div>
+                <div class="flow-step">
+                  <span class="flow-step__num">Paso 3</span>
+                  <span class="flow-step__name">Elección libre de centro</span>
+                  <span class="flow-step__detail">La familia elige cualquier colegio acreditado, público o privado.</span>
+                </div>
+                <div class="flow-step">
+                  <span class="flow-step__num">Paso 4</span>
+                  <span class="flow-step__name">Competencia en calidad</span>
+                  <span class="flow-step__detail">Los centros responden ante las familias, innovan y mejoran sus resultados.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 y 5. Ejemplo cotidiano y El matiz que suele omitirse -->
+        <div class="pillar__footnotes">
+          <aside class="callout">
+            <span class="callout__label">4 · Ejemplo cotidiano</span>
+            <p class="callout__text">
+              Funciona igual que una beca universitaria o un bono de alimentación: el Estado aporta los recursos para asegurar el acceso, pero no te obliga a ir a un único supermercado estatal asignado por tu calle; te permite elegir el establecimiento que mejor te atienda.
+            </p>
+          </aside>
+
+          <aside class="callout callout--nuance">
+            <span class="callout__label">5 · El matiz que suele omitirse</span>
+            <p class="callout__text">
+              El cheque escolar <strong>no propone eliminar la financiación pública de la educación básica</strong>. Su objetivo principal es igualar oportunidades desde abajo: dar a las familias de barrios con rentas bajas la misma capacidad de salida y elección que ya tienen las familias ricas, rompiendo la segregación por código postal.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECCIÓN 2: LA DIALÉCTICA DE FRIEDMAN EN ACCIÓN (OBJECIÓN VS. RESPUESTA)
+         ==================================================================== -->
+    <section class="band band--surface" id="debates" aria-labelledby="debates-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="debates-title">La dialéctica de Friedman en acción</h2>
+          <p class="section-head__lead">
+            Cuatro debates clásicos (objeción habitual frente a respuesta de Friedman) donde su método brilla en dos tiempos: primero la pregunta que desarma la premisa y después el argumento económico que la explica.
+          </p>
+        </div>
+
+        <div class="dialectic-list" id="dialectic-list" role="region" aria-label="Acordeón de debates clásicos de Milton Friedman">
+          <!-- Renderizado e interactividad gestionados por js/interactives.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECCIÓN 3: OTROS HITOS CLAVE DE SU LEGADO (VISTA RÁPIDA EN TARJETAS)
+         ==================================================================== -->
+    <section class="band band--paper" id="legado" aria-labelledby="legado-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="legado-title">Otros hitos clave de su legado</h2>
+          <p class="section-head__lead">
+            Cinco aportaciones adicionales que transformaron la macroeconomía académica, el sistema monetario internacional y la política pública contemporánea.
+          </p>
+        </div>
+
+        <div class="legacy-grid" id="legacy-grid">
+          <!-- Renderizado estructurado desde js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECCIÓN 4: MAPA DE CONEXIONES Y CIERRE
+         ==================================================================== -->
+    <section class="band band--surface" id="conexiones" aria-labelledby="conexiones-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="conexiones-title">Tres constantes que unifican toda su obra</h2>
+          <p class="section-head__lead">
+            Aunque escribió sobre inflación, educación, empresas, impuestos o defensa, casi todas las propuestas de Milton Friedman responden a tres principios invariables.
+          </p>
+        </div>
+
+        <div class="synthesis-diagram">
+          <div class="connections-svg-wrap">
+            <svg viewBox="0 0 960 175" width="100%" role="img" aria-label="Mapa visual que conecta los cinco pilares de Milton Friedman con tres constantes: incentivos reales, límites al monopolio estatal y poder de elección individual">
+              <!-- Fila superior: 5 pilares -->
+              <g font-family="Libre Franklin, sans-serif" font-size="12" font-weight="600" fill="#1A1917">
+                <rect x="10" y="10" width="172" height="44" rx="5" fill="#F6F3EC" stroke="#1C3557" stroke-width="1.2"/>
+                <text x="96" y="36" text-anchor="middle">I · Matriz del gasto</text>
+
+                <rect x="202" y="10" width="172" height="44" rx="5" fill="#F6F3EC" stroke="#1C3557" stroke-width="1.2"/>
+                <text x="288" y="36" text-anchor="middle">II · Doctrina empresarial</text>
+
+                <rect x="394" y="10" width="172" height="44" rx="5" fill="#F6F3EC" stroke="#1C3557" stroke-width="1.2"/>
+                <text x="480" y="36" text-anchor="middle">III · Monetarismo</text>
+
+                <rect x="586" y="10" width="172" height="44" rx="5" fill="#F6F3EC" stroke="#1C3557" stroke-width="1.2"/>
+                <text x="672" y="36" text-anchor="middle">IV · Libertad política</text>
+
+                <rect x="778" y="10" width="172" height="44" rx="5" fill="#F6F3EC" stroke="#1C3557" stroke-width="1.2"/>
+                <text x="864" y="36" text-anchor="middle">V · Cheque escolar</text>
+              </g>
+
+              <!-- Líneas de convergencia hacia las 3 constantes -->
+              <g stroke-width="1.4" fill="none" opacity="0.65">
+                <!-- Hacia Incentivos reales (x=165) -->
+                <path d="M96 54 C96 86, 165 86, 165 116" stroke="#1C3557"/>
+                <path d="M288 54 C288 88, 195 86, 165 116" stroke="#1C3557"/>
+                <path d="M864 54 C864 94, 225 90, 165 116" stroke="#1C3557" stroke-dasharray="4 3"/>
+
+                <!-- Hacia Límites al monopolio estatal (x=480) -->
+                <path d="M480 54 L480 116" stroke="#7B222E"/>
+                <path d="M672 54 C672 86, 515 88, 480 116" stroke="#7B222E"/>
+                <path d="M864 54 C864 88, 535 88, 480 116" stroke="#7B222E"/>
+
+                <!-- Hacia Poder de elección individual (x=795) -->
+                <path d="M96 54 C96 96, 735 90, 795 116" stroke="#865715" stroke-dasharray="4 3"/>
+                <path d="M672 54 C672 86, 765 86, 795 116" stroke="#865715"/>
+                <path d="M864 54 C864 86, 815 86, 795 116" stroke="#865715"/>
+              </g>
+
+              <!-- Fila inferior: 3 constantes -->
+              <g font-family="Source Serif 4, Georgia, serif" font-size="15" font-weight="500" fill="#F6F3EC">
+                <rect x="25" y="116" width="280" height="48" rx="6" fill="#1C3557"/>
+                <text x="165" y="145" text-anchor="middle">1. Incentivos reales</text>
+
+                <rect x="340" y="116" width="280" height="48" rx="6" fill="#7B222E"/>
+                <text x="480" y="145" text-anchor="middle">2. Límites al monopolio estatal</text>
+
+                <rect x="655" y="116" width="280" height="48" rx="6" fill="#865715"/>
+                <text x="795" y="145" text-anchor="middle">3. Poder de elección individual</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="constants-grid">
+            <article class="constant-card">
+              <div>
+                <span class="constant-card__num">Constante 01</span>
+                <h3 class="constant-card__title">Incentivos reales</h3>
+                <p class="constant-card__desc">
+                  Las personas y las instituciones responden a lo que ganan o pierden con sus decisiones, no a los deseos escritos en el preámbulo de una ley.
+                </p>
+              </div>
+              <div class="constant-card__links">
+                <a class="pillar-ref" href="#pilar-1">Pilar I · Matriz</a>
+                <a class="pillar-ref" href="#pilar-2">Pilar II · Empresa</a>
+                <a class="pillar-ref" href="#legado">NIT y Renta</a>
+              </div>
+            </article>
+
+            <article class="constant-card">
+              <div>
+                <span class="constant-card__num">Constante 02</span>
+                <h3 class="constant-card__title">Límites al monopolio estatal</h3>
+                <p class="constant-card__desc">
+                  Concentrar la emisión monetaria discrecional, la educación o el empleo en una única autoridad destruye la competencia y amenaza la libertad cívica.
+                </p>
+              </div>
+              <div class="constant-card__links">
+                <a class="pillar-ref" href="#pilar-3">Pilar III · Dinero</a>
+                <a class="pillar-ref" href="#pilar-4">Pilar IV · Libertad</a>
+                <a class="pillar-ref" href="#pilar-5">Pilar V · Cheque</a>
+              </div>
+            </article>
+
+            <article class="constant-card">
+              <div>
+                <span class="constant-card__num">Constante 03</span>
+                <h3 class="constant-card__title">Poder de elección individual</h3>
+                <p class="constant-card__desc">
+                  Devolver el margen de decisión a familias, consumidores y trabajadores genera mejor información, responsabilidad directa y movilidad social.
+                </p>
+              </div>
+              <div class="constant-card__links">
+                <a class="pillar-ref" href="#pilar-1">Pilar I · Gasto</a>
+                <a class="pillar-ref" href="#pilar-5">Pilar V · Colegios</a>
+                <a class="pillar-ref" href="#legado">Ejército voluntario</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       PIE DE PÁGINA EDITORIAL Y BIBLIOGRAFÍA RECOMENDADA
+       ==================================================================== -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand" style="color: var(--ink-on-dark);">
+            <span class="brand__mark" style="background-color: var(--bg-paper); color: var(--ink);" aria-hidden="true">MF</span>
+            <span class="footer-brand__title">Milton Friedman</span>
+          </div>
+          <p class="footer-brand__desc">
+            Guía visual y monografía didáctica de arquitectura modular dedicada a las principales aportaciones económicas y dialécticas de Milton Friedman (1912–2006).
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-col__head">Bibliografía básica recomendada</h3>
+          <ul class="bib-list">
+            <li class="bib-item">
+              <span class="bib-item__title">Capitalismo y libertad</span>
+              <span class="bib-item__meta">Milton Friedman (1962) · La relación entre libertad económica y política, el cheque escolar y el impuesto negativo sobre la renta.</span>
+            </li>
+            <li class="bib-item">
+              <span class="bib-item__title">Una historia monetaria de los Estados Unidos, 1867–1960</span>
+              <span class="bib-item__meta">Milton Friedman y Anna J. Schwartz (1963) · Estudio empírico clave sobre el monetarismo y las causas de la Gran Depresión.</span>
+            </li>
+            <li class="bib-item">
+              <span class="bib-item__title">Libertad de elegir</span>
+              <span class="bib-item__meta">Milton y Rose Friedman (1980) · Obra divulgativa y serie documental: la historia del lápiz y la matriz de las cuatro formas de gastar.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__head">Índice de la guía</h3>
+          <ul class="footer-nav">
+            <li><a href="#inicio">Portada e introducción</a></li>
+            <li><a href="#dialectica-intro">El comunicador y citas</a></li>
+            <li><a href="#pilar-1">I · Matriz del gasto</a></li>
+            <li><a href="#pilar-2">II · Doctrina Friedman</a></li>
+            <li><a href="#pilar-3">III · Monetarismo</a></li>
+            <li><a href="#pilar-4">IV · Libertad económica</a></li>
+            <li><a href="#pilar-5">V · Cheque escolar</a></li>
+            <li><a href="#debates">Dialéctica en acción</a></li>
+            <li><a href="#legado">Otros hitos del legado</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Repositorio didáctico sobre Milton Friedman · HTML, CSS y JavaScript vanilla</span>
+        <span>Retratos de dominio público / CC0 vía Wikimedia Commons</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

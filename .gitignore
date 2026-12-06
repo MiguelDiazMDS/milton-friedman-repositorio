@@ -1,0 +1,9 @@
+# Local tooling & verification artifacts
+.taste-skill/
+.agents/
+.claude/
+skills-lock.json
+shots/
+node_modules/
+.DS_Store
+*.log
