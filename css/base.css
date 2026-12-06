@@ -66,8 +66,8 @@ h1, h2, h3, h4, p, ul, ol, blockquote, dl, dd, figure {
   left: 12px;
   z-index: 100;
   padding: 10px 16px;
-  background: var(--accent-navy);
-  color: var(--ink-on-dark);
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
   font-size: var(--t-small);
   font-weight: 500;
   text-decoration: none;
@@ -156,7 +156,7 @@ h3 {
   text-decoration: none;
   color: var(--accent-navy);
   font-weight: 500;
-  border-bottom: 1px solid rgba(28, 53, 87, 0.3);
+  border-bottom: 1px solid var(--link-underline);
   transition: color var(--m-in) var(--m-ease), border-color var(--m-in) var(--m-ease);
 }
 
@@ -196,8 +196,8 @@ h3 {
 }
 
 .btn--primary {
-  background-color: var(--accent-navy);
-  color: var(--ink-on-dark);
+  background-color: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
 }
 
 .btn--secondary {
@@ -211,10 +211,10 @@ h3 {
     transform: translateY(-1px);
   }
   .btn--primary:hover {
-    background-color: var(--accent-navy-hover);
+    background-color: var(--btn-primary-hover);
   }
   .btn--secondary:hover {
-    background-color: rgba(26, 25, 23, 0.05);
+    background-color: var(--hover-tint);
     border-color: var(--ink);
   }
 }
@@ -272,6 +272,7 @@ h3 {
   height: 32px;
   border-radius: var(--r-sm);
   background-color: var(--bg-ink);
+  border: 1px solid var(--border-strong);
   color: var(--ink-on-dark);
   font-family: var(--font-serif);
   font-size: 0.9375rem;
@@ -368,7 +369,7 @@ h3 {
 }
 
 .nav-toggle:hover {
-  background-color: rgba(26, 25, 23, 0.05);
+  background-color: var(--hover-tint);
 }
 
 /* Panel móvil a pantalla completa */

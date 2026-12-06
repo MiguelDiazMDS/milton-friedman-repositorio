@@ -1,14 +1,18 @@
 /* ==========================================================================
    tokens.css — Sistema de diseño editorial (Monografía Milton Friedman)
-   Paleta de papel cálido, tinta carbón y acentos económicos sobrios.
+   Paleta de papel cálido / tinta carbón en modo claro y edición nocturna
+   automática para navegadores en dark mode (prefers-color-scheme: dark).
    Tipografía: Source Serif 4 (editorial/citas) + Libre Franklin (lectura/datos).
    ========================================================================== */
 
 :root {
+  color-scheme: light dark;
+
   /* Superficies y fondos (90%+ neutro editorial) */
   --bg-paper: #F6F3EC;
   --bg-surface: #ECE7DC;
   --bg-card: #FCFBF7;
+  --bg-nuance: #FAF6F3;
   --bg-ink: #17191E;
   --bg-ink-soft: #22252C;
 
@@ -32,6 +36,28 @@
 
   --accent-forest: #1F513B;
   --accent-forest-soft: #E2EFE8;
+
+  /* Botones y pastillas rellenas (alto contraste en ambos modos) */
+  --btn-primary-bg: #1C3557;
+  --btn-primary-hover: #142742;
+  --btn-primary-text: #F4F1EA;
+
+  /* Rellenos sólidos de diagramas SVG */
+  --svg-solid-navy: #1C3557;
+  --svg-solid-burgundy: #7B222E;
+  --svg-solid-forest: #1F513B;
+  --svg-solid-ochre: #865715;
+  --svg-solid-text: #F6F3EC;
+  --svg-solid-subtext: #E5EBF2;
+  --svg-banner-bad-bg: rgba(26, 25, 23, 0.06);
+  --svg-banner-good-bg: rgba(31, 81, 59, 0.1);
+
+  /* Controles y estados interactivos */
+  --hover-tint: rgba(26, 25, 23, 0.05);
+  --track-bg: rgba(26, 25, 23, 0.12);
+  --basket-lost-bg: rgba(123, 34, 46, 0.16);
+  --basket-lost-border: rgba(123, 34, 46, 0.45);
+  --link-underline: rgba(28, 53, 87, 0.3);
 
   /* Líneas y divisores */
   --border: rgba(26, 25, 23, 0.14);
@@ -92,6 +118,62 @@
 
   /* Sombras mínimas (solo elevación en hover) */
   --shadow-hover: 0 10px 24px rgba(26, 25, 23, 0.08);
+}
+
+/* Modo oscuro automático para navegadores configurados en dark mode */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-paper: #131418;
+    --bg-surface: #1A1C22;
+    --bg-card: #21242C;
+    --bg-nuance: #261E21;
+    --bg-ink: #0D0E12;
+    --bg-ink-soft: #171920;
+
+    --ink: #EFECE6;
+    --ink-secondary: #CFCAC0;
+    --ink-muted: #A39E94;
+    --ink-on-dark: #F4F1EA;
+    --ink-on-dark-muted: #B4AFA4;
+
+    --accent-navy: #84AEE6;
+    --accent-navy-hover: #A4C5F0;
+    --accent-navy-soft: rgba(132, 174, 230, 0.14);
+
+    --accent-burgundy: #E37E8A;
+    --accent-burgundy-soft: rgba(227, 126, 138, 0.14);
+
+    --accent-ochre: #E2B163;
+    --accent-ochre-soft: rgba(226, 177, 99, 0.15);
+
+    --accent-forest: #6BC197;
+    --accent-forest-soft: rgba(107, 193, 151, 0.14);
+
+    --btn-primary-bg: #2A4D7C;
+    --btn-primary-hover: #36629B;
+    --btn-primary-text: #F4F1EA;
+
+    --svg-solid-navy: #24446E;
+    --svg-solid-burgundy: #7F2632;
+    --svg-solid-forest: #1E543C;
+    --svg-solid-ochre: #8B5B17;
+    --svg-solid-text: #F4F1EA;
+    --svg-solid-subtext: #D7E2F0;
+    --svg-banner-bad-bg: rgba(227, 126, 138, 0.12);
+    --svg-banner-good-bg: rgba(107, 193, 151, 0.12);
+
+    --hover-tint: rgba(239, 236, 230, 0.06);
+    --track-bg: rgba(239, 236, 230, 0.14);
+    --basket-lost-bg: rgba(227, 126, 138, 0.15);
+    --basket-lost-border: rgba(227, 126, 138, 0.45);
+    --link-underline: rgba(132, 174, 230, 0.35);
+
+    --border: rgba(239, 236, 230, 0.12);
+    --border-strong: rgba(239, 236, 230, 0.24);
+    --border-on-dark: rgba(244, 241, 234, 0.14);
+
+    --shadow-hover: 0 12px 28px rgba(0, 0, 0, 0.42);
+  }
 }
 
 @media (max-width: 767px) {
